@@ -348,27 +348,7 @@ Use passwords of at least eight characters when configuring supervisor credentia
 
 ## 9. Demonstration Accounts and Example Data
 
-A demonstration player account is included with the submission
-to assist the TA during acceptance testing.
-
-### Player Credentials
-
-- Username: `DemoPlayer`
-- Password: `KeyVenture123`
-
-### Parent / Teacher Credentials
-
-- Supervisor password: `Teacher123`
-
-To access parental controls, select PARENT/TEACHER from the
-Main Menu and enter the supervisor password.
-
-Example player statistics and saved progress are included
-in the submitted `data/` directory.
-
-Additional player accounts can also be created through
-the application.
-
+The original course submission included a demonstration account, but this public source repository does not distribute its saved account data. On a fresh installation, create a new player account in the application and set a new supervisor password if you want to try the parent/teacher controls.
 
 ## 10. Data Storage
 
