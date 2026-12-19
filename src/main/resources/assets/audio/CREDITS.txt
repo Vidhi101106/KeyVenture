@@ -1,0 +1,24 @@
+KeyVenture - Audio Credits
+
+Background Music (background.wav)
+Title: Game Music Loop 7
+Creator: XtremeFreddy
+Source: Pixabay
+Asset ID: 145285
+
+Typing Sound (typing.wav)
+Title: Soft App Button Tap Sound #5
+Creator: Vadim_Makes_Sound
+Source: Pixabay
+Asset ID: 547873
+
+Damage Sound (damage.wav)
+Title: 8-bit Hurt
+Creator: chisper
+Source: Pixabay
+Asset ID: 634753
+
+The audio files were converted from MP3 to WAV for use with Java's built-in audio library.
+
+License information:
+https://pixabay.com/service/license-summary/

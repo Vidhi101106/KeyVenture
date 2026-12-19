@@ -1,0 +1,34 @@
+{
+  "levels": [
+    {
+      "number": 1,
+      "difficulty": "easy",
+      "timeLimit": 10,
+      "opponents": [
+        { "name": "Sprout", "health": 3, "points": 10 },
+        { "name": "Beetle", "health": 3, "points": 10 },
+        { "name": "Mushroom Guard", "health": 4, "points": 20 }
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "medium",
+      "timeLimit": 10,
+      "opponents": [
+        { "name": "Goblin Scout", "health": 4, "points": 20 },
+        { "name": "Rock Golem", "health": 5, "points": 25 },
+        { "name": "Shadow Wolf", "health": 5, "points": 30 }
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "hard",
+      "timeLimit": 15,
+      "opponents": [
+        { "name": "Ice Wraith", "health": 5, "points": 40 },
+        { "name": "Storm Knight", "health": 6, "points": 45 },
+        { "name": "Ancient Dragon", "health": 8, "points": 75 }
+      ]
+    }
+  ]
+}

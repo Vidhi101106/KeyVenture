@@ -1,0 +1,15 @@
+target/
+.DS_Store
+*.class
+.idea/
+.vscode/*.log
+*.iml
+# Do not commit user-specific live save files.
+data/players/
+dependency-reduced-pom.xml
+
+/data/playerProfile.json
+/data/playerProfile.json.tmp
+
+# Local player and supervisor data
+/data/

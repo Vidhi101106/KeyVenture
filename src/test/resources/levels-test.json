@@ -1,0 +1,9 @@
+{
+  "levels": [
+    { "number": 1, "difficulty": "Easy", "timeLimit": 7,
+      "opponents": [ { "name": "Test Slime", "health": 2, "points": 5 } ] },
+    { "number": 2, "difficulty": " HARD ", "timeLimit": 20,
+      "opponents": [ { "name": "Test Bat", "health": 1, "points": 0 },
+                     { "name": "Test Boss", "health": 9, "points": 99 } ] }
+  ]
+}

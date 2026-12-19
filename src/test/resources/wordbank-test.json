@@ -1,0 +1,4 @@
+{
+  "easy": ["alpha", "", "  beta  ", "alpha", null, "delta"],
+  "medium": []
+}
